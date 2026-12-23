@@ -134,7 +134,7 @@ impl Vna for NanoVnaV2 {
             let n = left.min(255);
             self.port.write_all(&[READFIFO, VALUES_FIFO, n as u8])?;
             self.port.read_exact(&mut buf[..n * RECORD])?;
-            for rec in buf[..n * RECORD].chunks_exact(RECORD).map(parse_record) {
+            for rec in buf[..n * RECORD].as_chunks::<RECORD>().0.iter().map(|r| parse_record(r)) {
                 if let Some(slot) = got.get_mut(rec.index as usize) {
                     *slot = Some(rec);
                 }
