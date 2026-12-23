@@ -167,7 +167,7 @@ impl eframe::App for App {
                 }
                 ui.add_space(20.0);
             });
-            self.page_offset = out.state.offset().y;
+            self.page_offset = out.state.clamped_offset().y;
         });
     }
 }

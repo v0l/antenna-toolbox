@@ -109,10 +109,7 @@ impl Tiles {
                     .name("tiles".into())
                     .spawn(move || {
                         while rx.recv().is_ok() {
-                            loop {
-                                let Some(id) = queue.lock().ok().and_then(|mut q| q.pop()) else {
-                                    break;
-                                };
+                            while let Some(id) = queue.lock().ok().and_then(|mut q| q.pop()) {
                                 let path = dir
                                     .as_ref()
                                     .map(|d| d.join(format!("{}/{}/{}.png", id.z, id.x, id.y)));
