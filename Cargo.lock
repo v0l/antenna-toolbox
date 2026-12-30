@@ -4609,7 +4609,7 @@ checksum = "e3a9fe34e3e7a50316060351f37187a3f546bce95496156754b601a5fa71b76e"
 [[package]]
 name = "sims-antenna"
 version = "0.1.0"
-source = "git+https://github.com/v0l/sims?rev=99ab20b26822ac11125e2fefb41a83995ca75b62#99ab20b26822ac11125e2fefb41a83995ca75b62"
+source = "git+https://github.com/v0l/sims?rev=546e699ba85ae6d587dd502582e367e430740f71#546e699ba85ae6d587dd502582e367e430740f71"
 dependencies = [
  "bytemuck",
  "faer",
@@ -4625,7 +4625,7 @@ dependencies = [
 [[package]]
 name = "sims-field"
 version = "0.1.0"
-source = "git+https://github.com/v0l/sims?rev=99ab20b26822ac11125e2fefb41a83995ca75b62#99ab20b26822ac11125e2fefb41a83995ca75b62"
+source = "git+https://github.com/v0l/sims?rev=546e699ba85ae6d587dd502582e367e430740f71#546e699ba85ae6d587dd502582e367e430740f71"
 dependencies = [
  "bytemuck",
  "pollster 0.4.0",
@@ -4637,12 +4637,12 @@ dependencies = [
 [[package]]
 name = "sims-hf"
 version = "0.1.0"
-source = "git+https://github.com/v0l/sims?rev=99ab20b26822ac11125e2fefb41a83995ca75b62#99ab20b26822ac11125e2fefb41a83995ca75b62"
+source = "git+https://github.com/v0l/sims?rev=546e699ba85ae6d587dd502582e367e430740f71#546e699ba85ae6d587dd502582e367e430740f71"
 
 [[package]]
 name = "sims-progress"
 version = "0.1.0"
-source = "git+https://github.com/v0l/sims?rev=99ab20b26822ac11125e2fefb41a83995ca75b62#99ab20b26822ac11125e2fefb41a83995ca75b62"
+source = "git+https://github.com/v0l/sims?rev=546e699ba85ae6d587dd502582e367e430740f71#546e699ba85ae6d587dd502582e367e430740f71"
 dependencies = [
  "web-time",
 ]
@@ -4650,7 +4650,7 @@ dependencies = [
 [[package]]
 name = "sims-propagation"
 version = "0.1.0"
-source = "git+https://github.com/v0l/sims?rev=99ab20b26822ac11125e2fefb41a83995ca75b62#99ab20b26822ac11125e2fefb41a83995ca75b62"
+source = "git+https://github.com/v0l/sims?rev=546e699ba85ae6d587dd502582e367e430740f71#546e699ba85ae6d587dd502582e367e430740f71"
 dependencies = [
  "dirs",
  "ehttp",

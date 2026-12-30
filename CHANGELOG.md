@@ -6,7 +6,7 @@ All notable changes to Antenna Toolbox are listed here. The format follows
 
 ## [Unreleased]
 
-## [0.2.4] - 2026-12-23
+## [0.2.4] - 2026-12-30
 
 ### Fixed
 - The AUR package no longer panics at start on a clean Arch: it now depends on the window libraries the binary loads at run time.
